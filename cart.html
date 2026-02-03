@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini E-Commerce | Cart</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <a href="index.html" class="logo">🛒 Mini Shop</a>
+    <div class="header-actions">
+      <label class="theme-toggle" aria-label="Toggle dark mode">
+        <input type="checkbox" id="themeToggle" aria-hidden="true">
+        <span class="theme-slider"></span>
+      </label>
+      <a href="cart.html" class="cart-link" aria-label="View cart">
+        Cart <span id="cartCount" class="cart-count">0</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="main cart-main">
+    <section class="hero">
+      <h1>Your Cart</h1>
+      <p>Update quantities or remove items below.</p>
+    </section>
+
+    <div class="cart-layout">
+      <section class="cart-items" id="cartItems">
+        <!-- Cart rows injected by JS -->
+      </section>
+
+      <aside class="cart-summary">
+        <h2>Summary</h2>
+        <div class="summary-row">
+          <span>Subtotal</span>
+          <span id="subtotal">$0.00</span>
+        </div>
+        <div class="discount-row">
+          <label for="couponInput">Coupon</label>
+          <div class="coupon-input-wrap">
+            <input type="text" id="couponInput" placeholder="e.g. SAVE10" aria-label="Coupon code">
+            <button type="button" id="applyCoupon">Apply</button>
+          </div>
+          <p id="couponMessage" class="coupon-message" aria-live="polite"></p>
+        </div>
+        <div class="summary-row discount-line" id="discountLine" style="display: none;">
+          <span>Discount</span>
+          <span id="discountAmount">-$0.00</span>
+        </div>
+        <div class="summary-row total-row">
+          <span>Total</span>
+          <span id="total">$0.00</span>
+        </div>
+        <a href="index.html" class="btn btn-secondary">Continue Shopping</a>
+      </aside>
+    </div>
+
+    <div id="emptyCart" class="empty-cart hidden">
+      <p>Your cart is empty.</p>
+      <a href="index.html" class="btn btn-primary">Browse Products</a>
+    </div>
+  </main>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+</body>
+</html>

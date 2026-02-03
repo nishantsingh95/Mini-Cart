@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini E-Commerce | Shop</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <a href="index.html" class="logo">🛒 Mini Shop</a>
+    <div class="header-actions">
+      <label class="theme-toggle" aria-label="Toggle dark mode">
+        <input type="checkbox" id="themeToggle" aria-hidden="true">
+        <span class="theme-slider"></span>
+      </label>
+      <a href="cart.html" class="cart-link" aria-label="View cart">
+        Cart <span id="cartCount" class="cart-count">0</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="hero">
+      <h1>Browse Products</h1>
+      <p>Add items to your cart and checkout when ready.</p>
+    </section>
+
+    <section class="filters">
+      <div class="search-wrap">
+        <input type="search" id="searchInput" placeholder="Search products..." aria-label="Search products">
+      </div>
+      <div class="category-wrap">
+        <label for="categoryFilter">Category:</label>
+        <select id="categoryFilter" aria-label="Filter by category">
+          <option value="">All</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="products" id="productsList">
+      <!-- Products injected by JS -->
+    </section>
+
+    <p id="noResults" class="no-results hidden">No products match your search.</p>
+  </main>
+
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
